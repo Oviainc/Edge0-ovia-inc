@@ -1,3 +1,31 @@
+# Ovia Inc — Edge0 (fork of Edge0-AI/Edge0)
+
+<img src="assets/edge0-release/hero.png" alt="Ovia Inc — Edge0 hero image from the upstream project assets, device-native foundation models" width="100%"/>
+
+> **Ovia Inc fork.** We maintain this fork of [Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0), the device-native foundation model line and its streaming mixture-of-experts inference framework. OVIA additions are documentation only: this header (reference note, OVIA section, Story, French and Spanish editions). Upstream code and content are unchanged from the fork point, except where a later commit says so. All credit belongs to Edge0-AI and the upstream contributors. Licence: Apache-2.0 (see LICENSE in this repository).
+
+## What this is
+
+Edge0 is an open-source inference framework and model family built to run very large models on ordinary devices: a 145B model on a laptop, a 35B model on a phone. The technique is a latent mixture-of-experts design with weights streamed from SSD and a router that predicts which experts to load a step ahead, so only a fraction of the model sits in memory at any moment. One program runs every Edge0 model across macOS, iOS, Android, Linux and Windows, with releases published through Hugging Face and ModelScope.
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+We hold Edge0 on the local inference shelf. Local-first models are a standing line of our work: what runs on the machine in front of the user needs no network, keeps data on the device, and answers at device speed. A 145B-class model running on a laptop changes what can be offered on premises and on set, and the streaming design is the part worth studying closely. The fit runs across our fields: AI agents (capable local models to drive them), virtual production (on-device inference where the work happens), and BI and data work (analysis that never leaves the machine).
+
+## Story
+
+Edge0 starts from the constraint most model work treats as a deal-breaker: the device is small and the model is not. Instead of shrinking the model to fit, the project streams it, predicting loads ahead of need so a sparse subset of experts does the work at each step. We forked Edge0-AI/Edge0 for the collection as the strongest current example of that position, and as a testbed: the published quality and speed claims can be checked against our own local runs, model by model. What we evaluate: the 145B and 120B releases on real hardware, the smaller 35B and 8B previews on phones, and how the unified engine behaves as a local server for agent tooling.
+
+## Français
+
+Nous maintenons ce fork de [Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0), la famille de modèles de fondation natifs pour appareils et son cadre d'inférence à mélange d'experts en continu: un modèle de 145B sur un portable, un modèle de 35B sur un téléphone, avec des poids diffusés depuis le SSD. Nos ajouts sont documentaires seulement; le code amont est inchangé depuis le point de fork. OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines. Nous le gardons sur l'étagère de l'inférence locale, pour les modèles qui tournent sur la machine de l'utilisateur, sans réseau. Licence: Apache-2.0; tout le crédit revient à Edge0-AI et aux contributeurs amont. Le projet amont publie ses propres éditions en français et en espagnol (README_fr.md et README_es.md dans ce dépôt).
+
+## Español
+
+Mantenemos este fork de [Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0), la familia de modelos de fundación nativos para dispositivos y su marco de inferencia de mezcla de expertos en continuo: un modelo de 145B en una portátil y uno de 35B en un teléfono, con pesos transmitidos desde el SSD. Nuestras adiciones son solo documentales; el código original no cambia desde el punto de fork. OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito. Lo conservamos en la estantería de inferencia local, para los modelos que corren en la máquina del usuario, sin red. Licencia: Apache-2.0; todo el crédito es de Edge0-AI y de los colaboradores originales. El proyecto original publica sus propias ediciones en francés y en español (README_fr.md y README_es.md en este repositorio).
+
 <p align="center"><img src="assets/edge0-release/hero.png" alt="Edge0" width="100%"></p>
 
 <h1 align="center">Edge0</h1>
